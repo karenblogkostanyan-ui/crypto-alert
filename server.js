@@ -941,3 +941,16 @@ wss.on(
 connectToBinance(
   "BTCUSDT"
 );
+fetch(
+  "https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT"
+)
+  .then(response => response.text())
+  .then(data => {
+    console.log("🧪 Binance REST:", data);
+  })
+  .catch(error => {
+    console.error(
+      "❌ Binance REST ошибка:",
+      error.message
+    );
+  });
