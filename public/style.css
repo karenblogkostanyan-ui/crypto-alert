@@ -1,0 +1,245 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  font-family: Arial, sans-serif;
+
+  background:
+    radial-gradient(
+      circle at top,
+      #1b2948,
+      #080b12 60%
+    );
+
+  color: white;
+}
+
+.app {
+  width: min(700px, 92%);
+
+  margin: auto;
+
+  padding: 25px 0 50px;
+}
+
+header {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+h1 {
+  margin: 0;
+
+  font-size: 28px;
+}
+
+header p {
+  margin: 6px 0 0;
+
+  color: #8d99ad;
+}
+
+.status {
+  padding: 8px 12px;
+
+  border-radius: 20px;
+
+  background: #252d3e;
+
+  color: #9da8bb;
+
+  font-size: 13px;
+}
+
+.status.connected {
+  background: #123520;
+
+  color: #57e58b;
+}
+
+.status.error {
+  background: #38181d;
+
+  color: #ff7580;
+}
+
+.price-card,
+.panel {
+  background: rgba(18, 24, 38, 0.92);
+
+  border: 1px solid #29344b;
+
+  border-radius: 18px;
+
+  padding: 25px;
+
+  margin-bottom: 18px;
+
+  box-shadow:
+    0 15px 40px rgba(0,0,0,.25);
+}
+
+.price-card {
+  text-align: center;
+
+  padding: 40px 20px;
+}
+
+.coin-name {
+  color: #8f9bb0;
+
+  font-size: 15px;
+
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: clamp(42px, 10vw, 65px);
+
+  font-weight: 800;
+
+  letter-spacing: -2px;
+}
+
+.change {
+  margin-top: 10px;
+
+  color: #8f9bb0;
+}
+
+h2 {
+  margin-top: 0;
+
+  font-size: 19px;
+}
+
+label {
+  display: block;
+
+  margin: 18px 0 8px;
+
+  color: #aeb8ca;
+
+  font-size: 14px;
+}
+
+select,
+input {
+  width: 100%;
+
+  padding: 14px;
+
+  border-radius: 10px;
+
+  border: 1px solid #303b54;
+
+  background: #0c111c;
+
+  color: white;
+
+  font-size: 16px;
+
+  outline: none;
+}
+
+.threshold {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.threshold input {
+  flex: 1;
+}
+
+.threshold span {
+  color: #8f9bb0;
+}
+
+button {
+  width: 100%;
+
+  padding: 15px;
+
+  margin-top: 18px;
+
+  border: none;
+
+  border-radius: 11px;
+
+  background: white;
+
+  color: #080b12;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #252e41;
+
+  color: #d3d9e4;
+}
+
+.message {
+  min-height: 20px;
+
+  margin-top: 15px;
+
+  text-align: center;
+
+  color: #8f9bb0;
+
+  font-size: 14px;
+}
+
+.signal {
+  padding: 15px;
+
+  border-radius: 10px;
+
+  background: #0c111c;
+
+  color: #9da8bb;
+
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+
+  margin-top: 30px;
+
+  color: #59667c;
+
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+
+  header {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .status {
+    align-self: flex-start;
+  }
+
+}

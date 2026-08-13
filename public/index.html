@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#0b1020">
+
+  <title>Crypto Alert</title>
+
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <header>
+      <div>
+        <h1>₿ Crypto Alert</h1>
+        <p>Мониторинг цены и уведомления</p>
+      </div>
+
+      <div id="status" class="status">
+        ● Ожидание
+      </div>
+    </header>
+
+
+    <section class="price-card">
+
+      <div class="coin-name">
+        BTC / USDT
+      </div>
+
+      <div id="price" class="price">
+        —
+      </div>
+
+      <div id="change" class="change">
+        Ожидание данных...
+      </div>
+
+    </section>
+
+
+    <section class="panel">
+
+      <h2>Настройка уведомления</h2>
+
+      <label for="coin">
+        Монета
+      </label>
+
+      <select id="coin">
+        <option value="BTCUSDT">BTC / USDT</option>
+        <option value="ETHUSDT">ETH / USDT</option>
+        <option value="SOLUSDT">SOL / USDT</option>
+        <option value="BNBUSDT">BNB / USDT</option>
+        <option value="XRPUSDT">XRP / USDT</option>
+      </select>
+
+
+      <label for="threshold">
+        Уведомлять при изменении на
+      </label>
+
+      <div class="threshold">
+
+        <input
+          id="threshold"
+          type="number"
+          min="0.00000001"
+          step="0.00000001"
+          value="0.001"
+        >
+
+        <span>USDT</span>
+
+      </div>
+
+
+      <button id="enable">
+        🔔 Включить уведомления
+      </button>
+
+
+      <button id="disable" class="secondary">
+        🔕 Отключить уведомления
+      </button>
+
+
+      <div id="message" class="message"></div>
+
+    </section>
+
+
+    <section class="panel">
+
+      <h2>Последний сигнал</h2>
+
+      <div id="lastSignal" class="signal">
+        Пока сигналов нет
+      </div>
+
+    </section>
+
+
+    <footer>
+      Crypto Alert
+    </footer>
+
+  </div>
+
+  <script src="/app.js"></script>
+
+</body>
+</html>
